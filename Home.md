@@ -15,19 +15,19 @@ Dependency graph:
 Data Structures:
 
 team:
-*  id: Number,
-*  teamName: String,
+*  id: Number
+*  teamName: String
 *  dateCreated: Date
 
 player:
-*  id: Number,
-*  firstName: String,
-*  lastName: String,
-*  country: String,
-*  team: <Reference to team.id>
+*  id: Number
+*  firstName: String
+*  lastName: String
+*  country: String
+*  team: (Reference to team.id)
 
 score: 
-*  id: Number,
-*  team: <Reference to team.id>,
-*  date: Date,
+*  id: Number
+*  team: (Reference to team.id)
+*  date: Date
 *  points: Number
