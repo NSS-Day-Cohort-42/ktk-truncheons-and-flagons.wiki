@@ -11,3 +11,26 @@ Wireframe flow for clicking the "GAME SETUP" button:
 Dependency graph:
 
 ![](https://raw.githubusercontent.com/NSS-Day-Cohort-42/ktk-truncheons-and-flagons/master/images/mockups/dependencies.png)
+
+Data Structures:
+
+team: {
+ id: Number,
+ teamName: String,
+ dateCreated: Date
+}
+
+player: {
+ id: Number,
+ firstName: String,
+ lastName: String,
+ country: String,
+ team: <Reference to team.id>
+}
+
+score: {
+ id: Number,
+ team: <Reference to team.id>,
+ date: Date,
+ points: Number
+}
