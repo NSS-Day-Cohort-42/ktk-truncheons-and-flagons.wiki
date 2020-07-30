@@ -24,10 +24,10 @@ player:
 *  firstName: String
 *  lastName: String
 *  country: String
-*  team: (Reference to team.id)
+*  teamId: (Reference to team.id)
 
 score: 
 *  id: Number
-*  team: (Reference to team.id)
+*  teamId: (Reference to team.id)
 *  date: Date
 *  points: Number
