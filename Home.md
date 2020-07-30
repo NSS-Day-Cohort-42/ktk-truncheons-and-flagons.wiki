@@ -16,7 +16,7 @@ Data Structures:
 
 team:
 *  id: Number
-*  teamName: String
+*  name: String
 *  dateCreated: Date
 
 player:
