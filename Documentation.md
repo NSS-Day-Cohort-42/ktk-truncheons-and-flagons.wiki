@@ -12,5 +12,7 @@ detail:  {
 scoresInfo: specificValues
 }
 
+"PlayerStateChanged"
+
 
 # Naming Conventions
