@@ -14,5 +14,9 @@ scoresInfo: specificValues
 
 "PlayerStateChanged"
 
+"teamStateChanged"
+
+"startGameButtonClicked"
+
 
 # Naming Conventions
